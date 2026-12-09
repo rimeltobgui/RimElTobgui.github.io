@@ -79,7 +79,7 @@
     lastFocus = watch;
     const film = films[selected];
     dialog.querySelector('h2').textContent = film.name;
-    dialog.querySelector('.film-detail').textContent = film.detail;
+    dialog.querySelector('.film-summary').textContent = film.detail;
     player.poster = excerpt.poster;
     player.src = asset('video/' + selected + '.mp4');
     dialog.showModal();

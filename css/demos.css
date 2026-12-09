@@ -83,3 +83,5 @@ html:has(.demo-player[open]) { overflow: hidden; }
   .player-bar { padding-block: 3px; }
   .film-detail { display: none; }
 }
+
+.film-detail a { white-space: nowrap; font-size: .94em; }
